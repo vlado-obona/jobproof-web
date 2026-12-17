@@ -19,7 +19,10 @@
 <main>
 <div class="card">
 <h1>Zásady ochrany súkromia</h1>
-<p class="muted">Aplikácia <b>JobProof</b> (iPhone, iPad, Android) · pilotná verzia · platné od 16. 11. 2026</p>
+<p class="muted">Aplikácia <b>JobProof</b> (iPhone, iPad, Android) · pilotná verzia · platné od 1. 1. 2027 · <a href="2026-11-16/">predchádzajúce znenie</a> (platné od 16. 11. 2026 do 31. 12. 2026)</p>
+<p class="note"><b>Nové znenie od 1. 1. 2027.</b> Oproti zneniu zo 16. 11. 2026 pribudol záznam o prijatí podmienok, ktorý si
+  ponecháme aj po zmazaní účtu, 4 roky; a presnejšie hovoríme, čo ide do prepisu hlasu a do AI (názvy položiek tvojho cenníka
+  bez cien, nahradenie údajov zákazníka zástupným označením). Aplikácia ťa o prijatie tohto znenia požiada pri otvorení.</p>
 
 <h2>Kto spracúva tvoje údaje</h2>
 <p>BEDEKA, s.r.o., Hlavná 2894/47, 080 01 Prešov, Slovensko, IČO 47735511, zapísaná v OR Okresného súdu Prešov, oddiel Sro, vložka č. 30360/P (ďalej „my“).<br>
@@ -31,7 +34,8 @@ Kontakt pre otázky k osobným údajom: <a href="mailto:info@operatorsystem.sk">
   <li><b>Žiadne reklamy</b>, žiadne reklamné ani sledovacie nástroje, údaje <b>nepredávame</b> a nezdieľame na marketing.</li>
   <li>Polohu telefónu appka zistí <b>len keď o to požiadaš</b> – ťuknutím na ikonu polohy pri adrese zákazky, aby adresu doplnila. Polohu <b>neukladáme</b> ani nesledujeme; z fotiek polohu (EXIF) odstraňujeme.</li>
   <li>Dáta sú uložené na serveroch v <b>EÚ (Frankfurt)</b>, prenos je šifrovaný. Prepis hlasu prebieha v <b>EÚ</b> (<a href="#prepis">pozri nižšie</a>); AI spracovanie textu obhliadky môže prebiehať aj mimo EÚ (<a href="#ai">pozri nižšie</a>).</li>
-  <li>Účet aj všetky dáta môžeš kedykoľvek <a href="../zmazanie-uctu/">zmazať</a>.</li>
+  <li>Účet aj všetky dáta môžeš kedykoľvek <a href="../zmazanie-uctu/">zmazať</a>. Ostane len záznam o tom, že si prijal
+    podmienky pilotu – ponecháme si ho 4 roky (<a href="#ako-dlho">pozri nižšie</a>).</li>
 </ul>
 
 <h2>Dve úlohy: tvoje údaje a údaje tvojich zákazníkov</h2>
@@ -46,6 +50,7 @@ Kontakt pre otázky k osobným údajom: <a href="mailto:info@operatorsystem.sk">
 <table>
   <tr><th>Údaje</th><th>Na čo</th><th>Právny základ</th></tr>
   <tr><td>Účet: e-mail, meno, prihlasovacie údaje (heslo len v zašifrovanej podobe)</td><td>prihlásenie, obnovenie prístupu, komunikácia k pilotu</td><td>plnenie zmluvy (čl. 6 ods. 1 písm. b) GDPR)</td></tr>
+  <tr><td>Záznam o prijatí podmienok pilotu a týchto zásad: tvoj e-mail, označenie účtu a firmy, verzia znenia a čas prijatia</td><td>doklad o tom, kto, kedy a ktoré znenie prijal (za seba aj za firmu)</td><td>plnenie zmluvy a oprávnený záujem – preukázanie uzavretia zmluvy (čl. 6 ods. 1 písm. b) a f) GDPR)</td></tr>
   <tr><td>Firma: názov, IČO, DIČ, IČ DPH, adresa, kontakt, IBAN, režim DPH</td><td>údaje na ponukách, protokoloch a fakturačných podkladoch</td><td>plnenie zmluvy</td></tr>
   <tr><td>Zákazky a zákazníci: meno, kontakt, adresa, IČO/DIČ/IČ DPH</td><td>evidencia zákaziek a dokumentov</td><td>sprostredkovanie pre teba (čl. 28 GDPR)</td></tr>
   <tr><td>Fotky, hlasové nahrávky a ich prepis, rozmery, poznámky</td><td>záznam obhliadky a realizácie, AI návrh položiek</td><td>plnenie zmluvy / sprostredkovanie</td></tr>
@@ -81,13 +86,18 @@ Kontakt pre otázky k osobným údajom: <a href="mailto:info@operatorsystem.sk">
     modelov.</li>
   <li>Do prepisu neposielame meno, telefón ani adresu zákazníka z evidencie – prepíše sa len to, čo do hlasovej
     poznámky povieš.</li>
+  <li>Spolu so zvukom posielame len krátky pomocný zoznam slov, aby prepis lepšie rozumel odborným výrazom: tvoj odbor,
+    názvy položiek tvojho cenníka (<b>bez cien</b>) a bežné výrazy remesla. Slová, ktoré sa zhodujú s menom alebo adresou
+    zákazníka danej zákazky, z neho vynechávame.</li>
 </ul>
 
 <h2 id="ai">AI spracovanie</h2>
-<p>Po uzavretí obhliadky sa prepis hlasových poznámok, textové poznámky, rozmery a riziká pošlú cez náš server na
-  spracovanie modelom AI (Claude od spoločnosti Anthropic), ktorý navrhne položky ponuky a zoznam chýbajúcich
-  informácií. Appka nikdy nevolá AI priamo. <b>Fotky ani zvukové nahrávky AI neposielame</b> a údaje zákazníka
-  z evidencie (meno, telefón, adresu) tiež nie – v prepise však ostane, čo do hlasovej poznámky povieš.
+<p>Po uzavretí obhliadky sa prepis hlasových poznámok, textové poznámky, rozmery, riziká a <b>názvy položiek tvojho
+  cenníka (bez cien)</b> pošlú cez náš server na spracovanie modelom AI (Claude od spoločnosti Anthropic), ktorý navrhne
+  položky ponuky a zoznam chýbajúcich informácií. Appka nikdy nevolá AI priamo. <b>Fotky ani zvukové nahrávky AI
+  neposielame</b> a údaje zákazníka z evidencie (meno, telefón, e-mail, adresu) tiež nie – ak ich v poznámke spomenieš,
+  pred odoslaním ich v texte nahradíme zástupným označením (napr. „[zákazník]“). Iné údaje, ktoré do hlasovej poznámky
+  povieš, v prepise ostanú.
   Anthropic <b>nesmie používať tvoje dáta na trénovanie</b> svojich modelov. Návrh vždy kontroluješ
   a potvrdzuješ ty – AI o ničom nerozhoduje (ceny ani DPH neurčuje).</p>
 
@@ -96,7 +106,7 @@ Kontakt pre otázky k osobným údajom: <a href="mailto:info@operatorsystem.sk">
 <table>
   <tr><th>Kto</th><th>Na čo</th><th>Kde</th></tr>
   <tr><td>Supabase Pte. Ltd. (Singapur)</td><td>databáza, úložisko súborov, prihlásenie, serverové funkcie</td><td>údaje uložené v EÚ – Frankfurt (Nemecko); prípadný prístup z krajín mimo EÚ len na základe štandardných zmluvných doložiek EÚ (zmluva o spracúvaní so Supabase)</td></tr>
-  <tr><td>Anthropic Ireland, Limited (Írsko) – Claude API; jeho ďalší sprostredkovatelia: Anthropic, PBC (USA) a poskytovatelia cloudovej infraštruktúry (Google Cloud, Amazon Web Services, Microsoft Azure, Cloudflare)</td><td>AI spracovanie textu obhliadky (návrh položiek, chýbajúce informácie) – bez fotiek, zvuku a údajov zákazníka z evidencie</td><td>spracovanie môže prebiehať aj mimo EÚ vrátane USA (spracovanie len v EÚ Anthropic neponúka); prenos na základe štandardných zmluvných doložiek EÚ (modul 3), ktoré sú súčasťou zmluvy o spracúvaní (DPA) s Anthropic; údaje sa nepoužívajú na trénovanie modelov; vstupy a výstupy Anthropic maže do 30 dní (pri podozrení na porušenie pravidiel používania ich môže uchovať až 2 roky)</td></tr>
+  <tr><td>Anthropic Ireland, Limited (Írsko) – Claude API; jeho ďalší sprostredkovatelia: Anthropic, PBC (USA) a poskytovatelia cloudovej infraštruktúry (Google Cloud, Amazon Web Services, Microsoft Azure, Cloudflare)</td><td>AI spracovanie textu obhliadky a názvov položiek cenníka bez cien (návrh položiek, chýbajúce informácie) – bez fotiek, zvuku a údajov zákazníka z evidencie</td><td>spracovanie môže prebiehať aj mimo EÚ vrátane USA (spracovanie len v EÚ Anthropic neponúka); prenos na základe štandardných zmluvných doložiek EÚ (modul 3), ktoré sú súčasťou zmluvy o spracúvaní (DPA) s Anthropic; údaje sa nepoužívajú na trénovanie modelov; vstupy a výstupy Anthropic maže do 30 dní (pri podozrení na porušenie pravidiel používania ich môže uchovať až 2 roky)</td></tr>
   <tr><td>[Poskytovateľ prevodu polohy na adresu – doplniť po výbere]</td><td>nájdenie adresy podľa súradníc (len súradnice, bez údajov o tebe – žiadosť posiela náš server)</td><td>[doplniť – EÚ/EHP alebo zmluva o spracúvaní]</td></tr>
   <tr><td>Soniox Inc. (USA) – prepis reči; jeho ďalší sprostredkovatelia sú <a href="#soniox">uvedení nižšie</a></td><td>prepis hlasových poznámok na text</td><td>spracovanie v <b>EÚ</b> (náš projekt je v regióne EÚ); mimo EÚ len obmedzene na zabezpečenie, podporu, prevádzku služby a plnenie povinností zo zákona; prenos na základe štandardných zmluvných doložiek EÚ (modul 2 / 3), ktoré sú súčasťou zmluvy o spracúvaní (DPA) so Soniox; nahrávky ani prepisy sa nepoužívajú na trénovanie; po prepise ich zo Soniox hneď mažeme (prípadné záložné kópie môže Soniox podľa svojich zásad uchovať ešte obmedzený čas); údaje nášho účtu u Soniox (fakturácia, štatistiky používania) sa môžu spracúvať aj mimo EÚ</td></tr>
   <tr><td>Apple (App Store, TestFlight)</td><td>distribúcia aplikácie pre iPhone a iPad</td><td>podľa podmienok Apple</td></tr>
@@ -121,10 +131,13 @@ Kontakt pre otázky k osobným údajom: <a href="mailto:info@operatorsystem.sk">
 </table>
 </div>
 
-<h2>Ako dlho údaje uchovávame</h2>
+<h2 id="ako-dlho">Ako dlho údaje uchovávame</h2>
 <ul>
   <li>Kým máš účet. Jednotlivé záznamy (fotky, nahrávky, rozmery, riziká) môžeš zmazať aj skôr, kým nie sú súčasťou uzavretého dokladu.</li>
   <li>Keď účet zmažeš v aplikácii, všetky údaje vrátane fotiek, nahrávok a dokumentov sa zo servera zmažú <b>hneď</b>; pri žiadosti e-mailom ich zmažeme do <b>30 dní</b>. Zo záloh zmiznú pri ich prepísaní, najneskôr do 30 dní.</li>
+  <li><b>Výnimka – záznam o prijatí podmienok:</b> tvoj e-mail, označenie účtu a firmy, verziu znenia a čas prijatia si
+    ponecháme aj po zmazaní účtu, <b>4 roky</b> od zmazania, ako doklad o uzavretí zmluvy (premlčacia doba v obchodných
+    vzťahoch). Potom sa zmaže automaticky. Na nič iné ho nepoužívame.</li>
   <li>Technické záznamy servera uchovávame najviac 30 dní.</li>
   <li>Zo Soniox nahrávky a prepisy mažeme hneď po stiahnutí prepisu (záložné kópie môže Soniox uchovať ešte obmedzený čas podľa svojich pravidiel zálohovania) – pozri <a href="#prepis">Prepis hlasu</a>.</li>
 </ul>
